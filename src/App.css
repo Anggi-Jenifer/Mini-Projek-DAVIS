@@ -1,0 +1,22 @@
+.App {
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+table {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #4a90e2;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 8px;
+  text-align: left;
+}
