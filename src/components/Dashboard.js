@@ -212,28 +212,52 @@ const Dashboard = () => {
         <p>
           <strong>1. Insight Utama:</strong>
           <p>
-            - Dominasi Pasar: Ferrero dan Mars menguasai jumlah stok terbesar,
-            menunjukkan ketergantungan inventaris pada dua raksasa ini.
+            <strong>- Dominasi Pasar:</strong> Ferrero dan Mars menguasai jumlah
+            stok terbesar, menunjukkan ketergantungan inventaris pada dua brand
+            ini.
           </p>
           <p>
-            - Segmentasi Premium: Rata-rata Cocoa sebesar 71.9% menunjukkan stok
-            berfokus pada segmen Dark Chocolate (produk premium/dewasa).
+            <strong>- Segmentasi Premium:</strong> Rata-rata Cocoa sebesar 69.2%
+            menunjukkan stok berfokus pada segmen Dark Chocolate (produk
+            premium/dewasa).
           </p>
           <p>
-            - Produk Unggulan: Kategori Praline adalah kategori paling populer,
-            mencerminkan minat konsumen yang tinggi pada cokelat isian.
+            <strong>- Produk Unggulan:</strong>- Produk Unggulan: Kategori
+            Praline adalah kategori paling populer, mencerminkan minat konsumen
+            yang tinggi pada cokelat isian.
           </p>
         </p>
         <p>
           <strong>2. Tren:</strong>
-          <p>- Variasi Produk Ekstrem: Line Chart menunjukkan fluktuasi tajam kandungan cocoa (50% ke 90%) antar produk, membuktikan strategi brand yang menyediakan pilihan kontras untuk konsumen.</p>
-          <p>- Tren Ukuran: Brand Mars dan Lindt mendominasi stok berukuran besar (>150g), sementara brand lain lebih fokus pada ukuran personal/kecil.</p>
+          <p>
+            <strong>- Variasi Produk Ekstrem:</strong> Line Chart menunjukkan
+            fluktuasi tajam kandungan cocoa (50% ke 90%) antar produk,
+            membuktikan strategi brand yang menyediakan pilihan kontras untuk
+            konsumen.
+          </p>
+          <p>
+            <strong>- Tren Ukuran:</strong> Brand Mars dan Lindt mendominasi
+            stok berukuran besar (150g), sementara brand lain lebih fokus pada
+            ukuran personal/kecil.
+          </p>
         </p>
         <p>
-          <strong>3. Rekomendasi:</strong> 
-          <p>- Ekspansi Kategori: Tambah varian pada kategori White dan Milk Chocolate karena porsinya saat ini terlalu kecil (berdasarkan Pie Chart).</p>
-          <p>- Rebalancing Stok: Kurangi dominasi Praline dan mulai tingkatkan stok brand premium yang masih sedikit (seperti Godiva atau Lindt) untuk menaikkan nilai jual inventaris.</p>
-          <p>- Pelabelan Rak: Kelompokkan produk berdasarkan rentang cocoa (50%, 70%, 90%) untuk memudahkan navigasi konsumen daripada berdasarkan ID produk.</p>
+          <strong>3. Rekomendasi:</strong>
+          <p>
+            <strong>- Ekspansi Kategori:</strong> Tambah varian pada kategori
+            White dan Milk Chocolate karena porsinya saat ini terlalu kecil
+            (berdasarkan Pie Chart).
+          </p>
+          <p>
+            <strong>- Rebalancing Stok:</strong> Kurangi dominasi Praline dan
+            mulai tingkatkan stok brand premium yang masih sedikit (seperti
+            Godiva atau Lindt) untuk menaikkan nilai jual inventaris.
+          </p>
+          <p>
+            <strong>- Pelabelan Rak:</strong> Kelompokkan produk berdasarkan
+            rentang cocoa (50%, 70%, 90%) untuk memudahkan navigasi konsumen
+            daripada berdasarkan ID produk.
+          </p>
         </p>
       </div>
     </div>
